@@ -1,6 +1,6 @@
 xStyle基于stylish-chrome开发，目前为止，xStyle与stylish有以下不同之处：
 
-* 支持Firefox
+* 支持Firefox，以WebExtension方式构建
 
 * 不依赖于userstyles.org，不向userstyles.org回传数据
 
