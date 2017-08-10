@@ -27,7 +27,7 @@ document.dispatchEvent(newEvent);
 
 # Method Two: JS
 
-__For compatibility reasons, this method is deprecated, please use method one__
+_For compatibility reasons, this method is deprecated, please use method one_
 
 # Method three: links
 
