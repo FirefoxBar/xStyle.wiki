@@ -19,8 +19,8 @@ After that, place a button that the user clicks to trigger the `xstyleInstall` e
 If you plan to display multiple styles for a user installation, set the value of `xstyle-name` and `xstyle-code` before each event. E.g:
 
 ```
-document.querySelector("link[rel='xstyle-name']").setAttribute('xstyle-name', 'Style Name');
-document.querySelector("link[rel='xstyle-code']").setAttribute('xstyle-name', 'https://userstyles.org/styles/chrome/130991.json');
+document.querySelector("link[rel='xstyle-name']").setAttribute('href', 'Style Name');
+document.querySelector("link[rel='xstyle-code']").setAttribute('href', 'https://userstyles.org/styles/chrome/130991.json');
 var newEvent = new CustomEvent('xstyleInstall', {detail: null});
 document.dispatchEvent(newEvent);
 ```
