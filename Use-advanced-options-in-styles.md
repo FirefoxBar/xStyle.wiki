@@ -21,16 +21,15 @@ For example:
 ```
 @advanced text a_text "A Text" "SomeWords"
 @advanced color a_color "A Color" #ffffff;
-@advanced dropdown browser "Your browser" <<<EOF
+@advanced dropdown browser "Your browser" <<<EOT
 	fx "Firefox" <<<EOT
 color: red; EOT;
 	cr "Chrome" <<<EOT
 color: green; EOT;
-EOF;
-@advanced image background "Page background" <<<EOF
+@advanced image background "Page background" <<<EOT
 	bg_1 "Background 1" "http://example.com/example.jpg"
 	bg_2 "Background 2" "http://example.com/photo.php?id=_A_IMAGE_ID_"
-EOF;
+EOT;
 ```
 
 # Type description
