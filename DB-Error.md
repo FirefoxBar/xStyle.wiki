@@ -1,0 +1,18 @@
+# Chrome
+
+* Find your Chrome profile folder - type in `chrome://version/` in Chrome, then look at "Profile Path".
+* Browse to this path with your OS's file browser.
+* Open the "IndexedDB" folder, then the "chrome-extension_hncgkmhphmncjohllpoleelnibpmccpj_0.indexeddb.leveldb" and the "chrome-extension_hncgkmhphmncjohllpoleelnibpmccpj_0.indexeddb.blob" folder. The database will be in this folder.
+* Close Chrome.
+* Check to make sure the files and directories are writable. The steps to do so depends on your OS, but generally involves right-clicking on the file and choosing "Properties". If the file is read-only, set it to read-write and start Chrome.
+* If the files and directories were already writable, but you still have problems, you can delete them (after backing it up if you wish). But you will lose any previously installed styles.
+
+# Firefox
+
+* Open `about:debugging`, find the "Internal UUID" of xStyle (`d52e1cf2-22e5-448d-a882-e68f3211fa76` e.g).
+* Find your Firefox profile folder - type in `about:support` in Firefox, then look at "Profile Folder".
+* Click "Open Floder".
+* Close Firefox.
+* Open the `storage/default/moz-extension+++{Internal UUID}` folder. The database will be in this folder.
+* Check to make sure the files and directories are writable. The steps to do so depends on your OS, but generally involves right-clicking on the file and choosing "Properties". If the file is read-only, set it to read-write and start Chrome.
+* If the files and directories were already writable, but you still have problems, you can delete them (after backing it up if you wish). But you will lose any previously installed styles.
