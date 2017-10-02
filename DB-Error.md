@@ -25,5 +25,5 @@ You can add an exception for xStyle:
 * Go to Privacy & Security.
 * Set History mode to "Use custom settings".
 * Click "Exceptions".
-* Paste our manifest URL: `moz-extension://{Internal UUID}/manifest.json` (the `{Internal UUID}` is the Internal UUID of xStyle you found in step one), for example, `moz-extension://d52e1cf2-22e5-448d-a882-e68f3211fa76/manifest.json`, Then click 'Allow'.
+* Paste our URL: `moz-extension://{Internal UUID}/` (the `{Internal UUID}` is the Internal UUID of xStyle you found in step one), for example, `moz-extension://d52e1cf2-22e5-448d-a882-e68f3211fa76/`, Then click 'Allow'.
 * Click 'Save settings'.
