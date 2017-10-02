@@ -19,8 +19,11 @@
 * If the files and directories were already writable, but you still have problems, you can delete them (after backing it up if you wish). But you will lose any previously installed styles.
 
 ## Using xStyle in Firefox's Private Mode
+
 I'm not sure that the following method is works well. But you can try it.
+
 Add an exception for xStyle:
+
 * Open `about:debugging`, find the Internal UUID of xStyle (e.g. `d52e1cf2-22e5-448d-a882-e68f3211fa76`).
 * Open Firefox options.
 * Go to Privacy & Security.
