@@ -9,6 +9,8 @@
 
 # Firefox
 
+**Make sure you are not in "Private mode"**
+
 * Open `about:debugging`, find the Internal UUID of xStyle (e.g. `d52e1cf2-22e5-448d-a882-e68f3211fa76`).
 * Find your Firefox profile folder - type in `about:support` in Firefox, then look at "Profile Folder", Click "Open Floder".
 * Close Firefox.
