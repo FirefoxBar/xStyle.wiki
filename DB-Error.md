@@ -20,7 +20,7 @@
 
 ## Using xStyle in Firefox's Private Mode
 
-I'm not sure that the following method is works well. But you can try it.
+I'm not sure that the following method will work well. But you can try it.
 
 Add an exception for xStyle:
 
