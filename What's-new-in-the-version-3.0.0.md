@@ -10,6 +10,16 @@ Because of new less format, and performance considerations, Edit page changed ba
 
 CSSLint is not work well with less, so we use stylelint to replace it
 
+# Add `exclude` support
+
+Now you can use `exlude("regular expression")` to exclude some sites or pages, for example, the following codes will apply to `http://example.com/*` but will not apply to `http://example.com/not/`:
+
+```css
+@-moz-document regexp("^http://example.com/(.*)$"), exclude("^http://example.com/not/(.*)") {
+/* Some css codes here */
+}
+```
+ 
 ## Fixed many bugs
 
 * Issue #44 and #43
@@ -33,6 +43,16 @@ Less（或写作LESS）是一种由Alexis Sellier设计的动态层叠样式表�
 ## 使用stylelint替代CSSLint
 
 CSSLint与Less不能很好的兼容，所以我们使用stylelint替代它
+
+## 增加`exclude`支持
+
+现在你可以使用`exlude("正则表达式")`来排除一些网页, 例如，下面的代码将会应用到`http://example.com/*`但不会应用到`http://example.com/not/`：
+
+```css
+@-moz-document regexp("^http://example.com/(.*)$"), exclude("^http://example.com/not/(.*)") {
+/* Some css codes here */
+}
+```
 
 ## 修复很多BUG
 
