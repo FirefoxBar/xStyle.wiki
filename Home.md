@@ -18,6 +18,6 @@
 
 * [Install styles from other sites](https://github.com/FirefoxBar/xStyle/wiki/Install-styles-from-other-sites)
 
-* [Use advanced options in styles](https://github.com/FirefoxBar/xStyle/wiki/Use-advanced-options-in-styles)
+* [Style format](https://github.com/FirefoxBar/xStyle/wiki/Style-format)
 
 **[Submit a BUG](https://github.com/FirefoxBar/xStyle/issues/new)**
