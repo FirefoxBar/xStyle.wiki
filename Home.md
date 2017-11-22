@@ -2,7 +2,7 @@
 
 * [从其他网站上安装样式](https://github.com/FirefoxBar/xStyle/wiki/%E4%BB%8E%E5%85%B6%E4%BB%96%E7%BD%91%E7%AB%99%E4%B8%8A%E5%AE%89%E8%A3%85%E6%A0%B7%E5%BC%8F)
 
-* [在样式中使用高级选项](https://github.com/FirefoxBar/xStyle/wiki/%E5%9C%A8%E6%A0%B7%E5%BC%8F%E4%B8%AD%E4%BD%BF%E7%94%A8%E9%AB%98%E7%BA%A7%E9%80%89%E9%A1%B9)
+* [样式格式](https://github.com/FirefoxBar/xStyle/wiki/%E6%A0%B7%E5%BC%8F%E6%A0%BC%E5%BC%8F)
 
 **[提交BUG](https://github.com/FirefoxBar/xStyle/issues/new)**
 
