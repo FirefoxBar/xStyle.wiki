@@ -28,6 +28,8 @@ Using regular expression to match url, the regular expressionto must start with 
 
 Using regular expression to exclude some pages, the regular expressionto must start with "^" and end with "$", for example, `regexp("^https?://example.com/(.*)$")`
 
+The location of the exclude rule has no effect. The exclude rule has higher priority than other rules
+
 # A simple demo
 
 ```css
