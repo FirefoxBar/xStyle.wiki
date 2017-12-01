@@ -10,7 +10,11 @@ Because of new less format, and performance considerations, Edit page changed ba
 
 CSSLint is not work well with less, so we use stylelint to replace it
 
-# Add `exclude` support
+## New popup panel
+
+We have degisned a new popup panel theme, we knew it is not perfect, so if you have any new ideas, please submit a issue to tell us
+
+## Add `exclude` support
 
 Now you can use `exlude("regular expression")` to exclude some sites or pages, for example, the following codes will apply to `http://example.com/*` but will not apply to `http://example.com/not/*`:
 
@@ -43,6 +47,10 @@ Less（或写作LESS）是一种由Alexis Sellier设计的动态层叠样式表�
 ## 使用stylelint替代CSSLint
 
 CSSLint与Less不能很好的兼容，所以我们使用stylelint替代它
+
+## 新的面板主题
+
+我们新设计了一个面板主题，我们知道它并不完美，因此，如果你有更好的想法，欢迎提交一个issue来告诉我们
 
 ## 增加`exclude`支持
 
