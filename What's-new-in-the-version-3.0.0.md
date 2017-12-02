@@ -34,6 +34,34 @@ Now you can use `exlude("regular expression")` to exclude some sites or pages, f
 
 * Other bugs
 
+### If you can not edit your styles after update
+
+Please try the following steps
+
+* Open the managemant page
+
+* Run the following code in console:
+```javascript
+getDatabase().then((db) => {
+	let tx = db.transaction(["styles"], "readwrite");
+	let os = tx.objectStore("styles");
+	os.openCursor().onsuccess = function(e) {
+		let cursor = e.target.result;
+		if (cursor) {
+			let s = cursor.value;
+			s.id = cursor.key;
+			delete s.type;
+			s = updateStyleFormat(s);
+			os.put(s);
+			cursor.continue();
+		}
+	};
+});
+browser.extension.getBackgroundPage().cachedStyles = null;
+```
+
+* refresh the page and try again. If you still can't edit, please submit the screenshot of the edit page's console in issue. Thank you
+
 ***
 
 ## 新增对less的支持
@@ -71,3 +99,32 @@ CSSLint与Less不能很好的兼容，所以我们使用stylelint替代它
 * 修复一些界面BUG
 
 * 其他BUG修复
+
+### 如果您在更新后无法编辑样式
+
+请尝试以下步骤：
+
+* 打开管理页面
+
+* 在console中运行下面代码：
+
+```javascript
+getDatabase().then((db) => {
+	let tx = db.transaction(["styles"], "readwrite");
+	let os = tx.objectStore("styles");
+	os.openCursor().onsuccess = function(e) {
+		let cursor = e.target.result;
+		if (cursor) {
+			let s = cursor.value;
+			s.id = cursor.key;
+			delete s.type;
+			s = updateStyleFormat(s);
+			os.put(s);
+			cursor.continue();
+		}
+	};
+});
+browser.extension.getBackgroundPage().cachedStyles = null;
+```
+
+* 刷新页面，重新尝试，如果依然无法编辑，请将编辑页面的console截图后提交issue，谢谢
