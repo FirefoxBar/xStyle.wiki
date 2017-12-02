@@ -60,7 +60,7 @@ getDatabase().then((db) => {
 browser.extension.getBackgroundPage().cachedStyles = null;
 ```
 
-* refresh the page and try again. If you still can't edit, please submit the screenshot of the edit page's console in issue. Thank you
+* Refresh the page and try again. If you still can't edit, please submit the screenshot of the edit page's console in issue. Thank you
 
 ***
 
