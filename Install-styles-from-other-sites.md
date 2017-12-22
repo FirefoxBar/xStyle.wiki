@@ -1,4 +1,4 @@
-xStyle does not depend on userstyles.org. You can let users install styles from your own web pages. However, in order not to affect the speed of more pages, currently only allow the URL for `https://*.github.io` and `https://*.oschina.io` to guide user installation style. Method three (link method) is not subject to this restriction.
+xStyle does not depend on userstyles.org. You can let users install styles from your own web pages. However, in order not to affect the speed of more pages, currently only allow the URL for `https://*.github.io` and `https://*.gitee.io` to guide user installation style. Method three (link method) is not subject to this restriction.
 
 Where the code file is the result of a single style export, md5 file contains the latest version of the originalMd5 text file, id is used to distinguish between different styles (same as the Url in code), please ensure that the style file id is different
 
