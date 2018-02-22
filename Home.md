@@ -4,7 +4,6 @@
 
 * [样式格式](https://github.com/FirefoxBar/xStyle/wiki/%E6%A0%B7%E5%BC%8F%E6%A0%BC%E5%BC%8F)
 
-**[提交BUG](https://github.com/FirefoxBar/xStyle/issues/new)**
 
 # 中文說明(繁體)
 
@@ -12,12 +11,14 @@
 
 * [樣式格式](https://github.com/FirefoxBar/xStyle/wiki/%E6%A8%A3%E5%BC%8F%E6%A0%BC%E5%BC%8F)
 
-**[回報BUG](https://github.com/FirefoxBar/xStyle/issues/new)**
-
 # English Documentation
 
 * [Install styles from other sites](https://github.com/FirefoxBar/xStyle/wiki/Install-styles-from-other-sites)
 
 * [Style format](https://github.com/FirefoxBar/xStyle/wiki/Style-format)
 
-**[Submit a BUG](https://github.com/FirefoxBar/xStyle/issues/new)**
+# 其他 Other
+
+* [GhostText](https://github.com/FirefoxBar/xStyle/wiki/GhostText)
+
+* [Submit a BUG / 提交BUG](https://github.com/FirefoxBar/xStyle/issues/new)
