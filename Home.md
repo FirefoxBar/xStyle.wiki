@@ -17,7 +17,7 @@
 
 * [Style format](https://github.com/FirefoxBar/xStyle/wiki/Style-format)
 
-# 其他 Other
+# 其他 / Other
 
 * [GhostText](https://github.com/FirefoxBar/xStyle/wiki/GhostText)
 
